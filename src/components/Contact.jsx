@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { Mail, Phone, MapPin, Send } from 'lucide-react';
-import { FaGithub, FaInstagram, FaLinkedin } from 'react-icons/fa6';
+import { FaGithub, FaInstagram, FaLinkedin, FaYoutube } from 'react-icons/fa6';
 import { useState } from 'react';
 
 export default function Contact() {
@@ -74,6 +74,9 @@ export default function Contact() {
                 </a>
                 <a href="https://www.instagram.com/abhay_ojha18?igsh=MTVmdmh0azNnMDhmeA==" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-lg glass flex items-center justify-center text-text-secondary hover:text-accent hover:border-accent/30 transition-all">
                   <FaInstagram size={18} />
+                </a>
+                <a href="https://www.youtube.com/@techmaster0507" target="_blank" rel="noopener noreferrer" aria-label="YouTube" className="w-10 h-10 rounded-lg glass flex items-center justify-center text-text-secondary hover:text-accent hover:border-accent/30 transition-all">
+                  <FaYoutube size={18} />
                 </a>
               </div>
             </div>
