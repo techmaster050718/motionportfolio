@@ -17,10 +17,10 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease: [0.32, 0.72, 0, 1] }}
         >
-          <div className="inline-flex max-w-full flex-wrap items-center gap-2 px-3 py-1 rounded-full bg-accent/10 border border-accent/20 text-accent text-sm font-medium mb-6">
-            <span className="relative flex h-2 w-2">
+          <div className="inline-flex max-w-full items-center gap-1.5 sm:gap-2 px-2.5 sm:px-3 py-1 rounded-full bg-accent/10 border border-accent/20 text-accent text-xs sm:text-sm font-medium mb-6">
+            <span className="relative flex h-1.5 w-1.5 sm:h-2 sm:w-2 shrink-0">
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent opacity-75"></span>
-              <span className="relative inline-flex rounded-full h-2 w-2 bg-accent"></span>
+              <span className="relative inline-flex rounded-full h-full w-full bg-accent"></span>
             </span>
             Software Engineer | Python Backend | Cloud & DevOps
           </div>
@@ -58,7 +58,7 @@ export default function Hero() {
 
         {/* Right Interactive Card */}
         <motion.div 
-          className="hidden lg:flex justify-center items-center perspective-1000"
+          className="flex md:hidden lg:flex justify-center items-center perspective-1000"
           initial={{ opacity: 0, scale: 0.9 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.8, delay: 0.2 }}
@@ -69,7 +69,7 @@ export default function Hero() {
             dragTransition={{ bounceStiffness: 600, bounceDamping: 20 }}
             animate={{ y: [0, -15, 0], rotateZ: [-1, 1, -1] }}
             transition={{ y: { duration: 4, repeat: Infinity, ease: "easeInOut" }, rotateZ: { duration: 6, repeat: Infinity, ease: "easeInOut" } }}
-            className="relative w-80 glass rounded-2xl p-6 cursor-grab active:cursor-grabbing border border-border shadow-2xl"
+            className="relative w-full max-w-xs glass rounded-2xl p-5 sm:p-6 cursor-grab active:cursor-grabbing border border-border shadow-2xl"
           >
             <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-accent to-accent-dark rounded-t-2xl" />
             <img 
