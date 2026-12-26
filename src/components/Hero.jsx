@@ -46,7 +46,7 @@ export default function Hero() {
               <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />
             </a>
             <a 
-              href="/Abhay Resume.pdf" 
+              href="/Abhay_Ojha_Resume.pdf" 
               download="Abhay_Ojha_Resume.pdf"
               className="group flex items-center gap-2 px-6 py-3.5 glass text-text-primary font-semibold rounded-lg hover:bg-white/5 transition-all duration-300"
             >

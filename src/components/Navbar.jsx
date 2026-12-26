@@ -46,7 +46,7 @@ export default function Navbar() {
             </a>
           ))}
           <a 
-            href="/Abhay Resume.pdf" 
+            href="/Abhay_Ojha_Resume.pdf" 
             download="Abhay_Ojha_Resume.pdf"
             className="flex items-center gap-2 px-4 py-2 bg-accent/10 border border-accent/30 text-accent rounded-lg text-sm font-semibold hover:bg-accent hover:text-bg-primary transition-all duration-300"
           >
@@ -86,7 +86,7 @@ export default function Navbar() {
                 </a>
               ))}
               <a 
-                href="/Abhay Resume.pdf" 
+                href="/Abhay_Ojha_Resume.pdf" 
                 download="Abhay_Ojha_Resume.pdf"
                 className="flex items-center justify-center gap-2 px-4 py-3 bg-accent text-bg-primary rounded-lg font-semibold mt-2"
                 onClick={() => setIsOpen(false)}

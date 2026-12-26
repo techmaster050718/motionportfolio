@@ -40,7 +40,7 @@ export default function About() {
               <p className="mt-1 text-sm text-text-secondary">Institute of Technology and Management (ITM), GIDA · Final Year</p>
             </div>
             <a 
-              href="/Abhay Resume.pdf" 
+              href="/Abhay_Ojha_Resume.pdf" 
               download="Abhay_Ojha_Resume.pdf"
               className="inline-flex items-center gap-2 mt-8 px-6 py-3 glass text-text-primary font-semibold rounded-lg hover:bg-white/5 transition-all duration-300 border border-border"
             >
