@@ -10,6 +10,15 @@ export const projects = [
     featured: true,
   },
   {
+    id: 'exam-platform',
+    title: 'Exam Prep Platform',
+    category: 'EdTech · Exam Platform',
+    description: 'A government exam preparation platform featuring 20,000+ unique objective-based questions across different competitive exams, paired with structured revision notes in a premium, user-friendly web interface.',
+    tech: ['HTML', 'CSS', 'JavaScript', 'GitHub Pages'],
+    live: 'https://techmaster050718.github.io/exam/',
+    github: 'https://github.com/techmaster050718/exam',
+  },
+  {
     id: 'fluentmind',
     title: 'FluentMind',
     category: 'AI Learning Platform',
